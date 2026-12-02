@@ -20,7 +20,7 @@ jobs:
     strategy:
       fail-fast: true
       matrix:
-        os: [ubuntu-latest]
+        os: [ubuntu-26.04]
         node: [26.6]
         experimental: [false]
     name: 👷 CI @qwik.dev/astro Node-${{ matrix.node }} under ${{ matrix.os }}
