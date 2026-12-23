@@ -38,8 +38,5 @@
     "husky": "^9.1.7",
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2"
-  },
-  "peerDependencies": {
-    "@emnapi/runtime": "^1.11.3"
   }
 }
