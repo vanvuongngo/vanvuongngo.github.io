@@ -22,16 +22,19 @@
     "@astrojs/check": "^0.9.12",
     "@qwik.dev/astro": "^1.2.0",
     "@qwik.dev/core": "2.0.0-rc.6",
-    "astro": "^7.5.2"
+    "astro": "^7.5.3"
   },
   "devDependencies": {
     "@emnapi/runtime": "^1.11.3",
-    "@types/eslint": "^8.56.12",
-    "@typescript-eslint/eslint-plugin": "^7.18.0",
-    "@typescript-eslint/parser": "^7.18.0",
-    "eslint": "^8.57.1",
+    "@eslint/eslintrc": "^3.3.7",
+    "@eslint/js": "^10.0.1",
+    "@types/eslint": "^9.6.1",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-astro": "^1.7.0",
     "eslint-plugin-qwik": "^1.20.5",
+    "globals": "^17.15.0",
     "husky": "^9.1.7",
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2"
